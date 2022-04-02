@@ -4,9 +4,9 @@
 различных состязаниях может работать с различными лошадьми. Жокеи входят в штат
 ипподрома.
 
-* Функциональные требования: 
-* Диаграмма файлов приложения: 
-* Дополнительная спецификация:
-* Схема базы данных:
-* Презентация проекта:
+* Функциональные требования: [`CLICK`](https://github.com/fpmi-tp2022/labrabota5t2-chernushkoarthur/wiki/Functional-requirements)
+* Диаграмма файлов приложения: [`CLICK`](https://github.com/fpmi-tp2022/labrabota5t2-chernushkoarthur/wiki/Application-files-diagram)
+* Дополнительная спецификация: [`CLICK`](https://github.com/fpmi-tp2022/labrabota5t2-chernushkoarthur/wiki/Additional-specification)
+* Схема базы данных: [`CLICK`](https://github.com/fpmi-tp2022/labrabota5t2-chernushkoarthur/wiki/Database-Schema)
+* Презентация проекта: [`CLICK`](https://github.com/fpmi-tp2022/labrabota5t2-chernushkoarthur/wiki/Project-presentation)
 
