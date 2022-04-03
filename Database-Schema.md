@@ -3,4 +3,4 @@
 
 ## SQL-file: 
 
-[`CLICK`](https://drive.google.com/file/d/1m79JCiwXDb8yfgqdzuHA3Ys8efhmyuvG/view?usp=sharing) 
+[`CLICK`](https://drive.google.com/drive/folders/1bwjdcI5ShA-nciaTN-FS3pqrxqLEf_TC) 
